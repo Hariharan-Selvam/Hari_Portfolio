@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-cyan">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARIHARAN.SYS // Grid Portfolio</title>
+    <meta name="description" content="Portfolio of Hariharan S, QA Engineer and Software Tester. Themed around the digital universe of Tron: Legacy.">
+    <!-- Google Fonts: Orbitron (Headings), Share Tech Mono (Labels/Code), Rajdhani (UI Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Dynamic Glowing Canvas Grid Background -->
+    <canvas id="grid-canvas"></canvas>
+    
+    <!-- Subtle overlay grid scanlines -->
+    <div class="scanlines"></div>
+
+    <!-- Navigation Intercept -->
+    <header class="navbar" id="navbar">
+        <div class="logo">
+            <span class="logo-accent">HARIHARAN</span><span class="logo-ext">.SYS</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Logs</a></li>
+                <li><a href="#education" class="nav-link">Library</a></li>
+                <li><a href="#contact" class="nav-link">Uplink</a></li>
+            </ul>
+        </nav>
+        <!-- Theme Protocol Selector -->
+        <div class="theme-selector" id="theme-selector" title="Switch Theme Protocol">
+            <span class="protocol-label">PROTOCOL:</span>
+            <button id="theme-toggle-btn" class="theme-toggle-btn">
+                <span class="btn-text">USER</span>
+                <span class="glow-dot"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="grid-container">
+        
+        <!-- Section: Home / Boot Sequence -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="boot-badge">SYSTEM DIAGNOSTIC: ACTIVE</div>
+                <h1 class="main-title">
+                    <span class="title-sub">PROGRAM://</span>
+                    <span class="title-main">HARIHARAN S</span>
+                </h1>
+                <h2 class="sub-title">SOFTWARE TESTER & QA ENGINEER</h2>
+                
+                <div class="console-box">
+                    <div class="console-header">
+                        <span class="console-dot red"></span>
+                        <span class="console-dot yellow"></span>
+                        <span class="console-dot green"></span>
+                        <span class="console-title">grid_init.sh</span>
+                    </div>
+                    <div class="console-body" id="typewriter-console">
+                        <p><span class="prompt">$</span> init_handshake --user="HARIHARAN_S"</p>
+                        <p class="response">// HANDSHAKE ESTABLISHED // SECURE CONNECTION</p>
+                        <p><span class="prompt">$</span> load_core_modules --skills</p>
+                        <p class="response">// MANUAL TESTING [OK] // AUTOMATION [OK] // API [OK]</p>
+                        <p><span class="prompt">$</span> check_status</p>
+                        <p class="response neon-pulse-text">// CURRENT STATUS: PURSUING MCA [GRAD: 2026]</p>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-tron btn-primary-tron" id="btn-projects">
+                        <span class="btn-glitch-text">SCAN PROJECTS LOG</span>
+                        <span class="btn-border"></span>
+                    </a>
+                    <a href="#contact" class="btn-tron btn-secondary-tron" id="btn-contact">
+                        <span class="btn-glitch-text">ESTABLISH UPLINK</span>
+                        <span class="btn-border"></span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-graphic">
+                <div class="disc-container">
+                    <!-- SVG Identity Disc -->
+                    <svg class="identity-disc" id="identity-disc" viewBox="0 0 200 200">
+                        <defs>
+                            <filter id="glow-effect" x="-20%" y="-20%" width="140%" height="140%">
+                                <feGaussianBlur stdDeviation="4" result="blur" />
+                                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                            </filter>
+                        </defs>
+                        <!-- Outer neon rim -->
+                        <circle cx="100" cy="100" r="90" class="disc-outer-rim" filter="url(#glow-effect)" />
+                        <!-- Outer dashed circuit details -->
+                        <circle cx="100" cy="100" r="82" class="disc-circuit-outer" stroke-dasharray="15 8 30 12 5 5" />
+                        <!-- Middle ring -->
+                        <circle cx="100" cy="100" r="70" class="disc-middle-rim" filter="url(#glow-effect)" />
+                        <!-- Inner dashed circuit details -->
+                        <circle cx="100" cy="100" r="62" class="disc-circuit-inner" stroke-dasharray="8 6 15 4" />
+                        <!-- Inner rim -->
+                        <circle cx="100" cy="100" r="48" class="disc-inner-rim" filter="url(#glow-effect)" />
+                        <!-- Disc spokes/lines -->
+                        <g class="disc-spokes">
+                            <line x1="100" y1="10" x2="100" y2="48" />
+                            <line x1="100" y1="190" x2="100" y2="152" />
+                            <line x1="10" y1="100" x2="48" y2="100" />
+                            <line x1="190" y1="100" x2="152" y2="100" />
+                        </g>
+                        <!-- Center Core Hub -->
+                        <circle cx="100" cy="100" r="30" class="disc-core-bg" />
+                        <circle cx="100" cy="100" r="28" class="disc-core-border" />
+                        <text x="100" y="104" class="disc-core-text" text-anchor="middle">USER</text>
+                    </svg>
+                    <!-- Disc Shadows / Ring effects -->
+                    <div class="disc-ring-glow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: About / Core Diagnostics -->
+        <section id="about" class="grid-section">
+            <h2 class="section-heading" data-text="01 // SYSTEM DIAGNOSTIC">01 // SYSTEM DIAGNOSTIC</h2>
+            
+            <div class="about-grid">
+                <!-- Program Bio Card -->
+                <div class="tron-panel bio-panel" id="about-bio">
+                    <div class="panel-header">
+                        <span class="panel-icon"><i class="fa-solid fa-microchip"></i></span>
+                        <h3>PROGRAM SUMMARY</h3>
+                    </div>
+                    <div class="panel-content">
+                        <p class="lead-text">
+                            Currently pursuing a <span class="highlight-text">Master of Computer Applications (MCA)</span>, designed with an extensive knowledge base in the Software Development Life Cycle (SDLC) and Software Testing Life Cycle (STLC).
+                        </p>
+                        <p>
+                            Specialized in ensuring system stability and code quality. Highly capable of deploying manual verification sweeps (Manual, Functional, Regression, Smoke Testing) and automated scripts (Selenium WebDriver, TestNG). Driven to intercept and log system defects to optimize program integrity.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Parameters / Strengths Card -->
+                <div class="tron-panel strengths-panel" id="about-strengths">
+                    <div class="panel-header">
+                        <span class="panel-icon"><i class="fa-solid fa-sliders"></i></span>
+                        <h3>SYSTEM PARAMETERS</h3>
+                    </div>
+                    <div class="panel-content">
+                        <ul class="parameter-list">
+                            <li>
+                                <div class="param-info">
+                                    <span class="param-name">ATTENTION TO DETAIL</span>
+                                    <span class="param-val">98%</span>
+                                </div>
+                                <div class="param-bar-bg">
+                                    <div class="param-bar-fill" style="width: 98%;"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="param-info">
+                                    <span class="param-name">PROBLEM SOLVING</span>
+                                    <span class="param-val">95%</span>
+                                </div>
+                                <div class="param-bar-bg">
+                                    <div class="param-bar-fill" style="width: 95%;"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="param-info">
+                                    <span class="param-name">TEAM COLLABORATION</span>
+                                    <span class="param-val">90%</span>
+                                </div>
+                                <div class="param-bar-bg">
+                                    <div class="param-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="param-info">
+                                    <span class="param-name">ADAPTABILITY</span>
+                                    <span class="param-val">92%</span>
+                                </div>
+                                <div class="param-bar-bg">
+                                    <div class="param-bar-fill" style="width: 92%;"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Skills / Skill Array -->
+        <section id="skills" class="grid-section">
+            <h2 class="section-heading" data-text="02 // SKILL ARRAY MODULES">02 // SKILL ARRAY MODULES</h2>
+            
+            <div class="skills-deck">
+                <!-- Card 1: Testing -->
+                <div class="tron-card skill-card" id="skill-testing">
+                    <div class="card-edge"></div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-shield-virus"></i></div>
+                        <h4>TESTING PROTOCOLS</h4>
+                        <ul class="skill-tags">
+                            <li>Manual Testing</li>
+                            <li>Functional Testing</li>
+                            <li>Regression Testing</li>
+                            <li>Smoke Testing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2: Automation -->
+                <div class="tron-card skill-card" id="skill-automation">
+                    <div class="card-edge"></div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
+                        <h4>AUTOMATION CORE</h4>
+                        <ul class="skill-tags">
+                            <li>Selenium WebDriver</li>
+                            <li>TestNG Framework</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3: API Testing -->
+                <div class="tron-card skill-card" id="skill-api">
+                    <div class="card-edge"></div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <h4>API INTERCEPT</h4>
+                        <ul class="skill-tags">
+                            <li>Postman Console</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 4: Languages -->
+                <div class="tron-card skill-card" id="skill-languages">
+                    <div class="card-edge"></div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h4>COMPILE LANGUAGES</h4>
+                        <ul class="skill-tags">
+                            <li>Java</li>
+                            <li>SQL Queries</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 5: Database -->
+                <div class="tron-card skill-card" id="skill-database">
+                    <div class="card-edge"></div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                        <h4>DATA ARCHIVES</h4>
+                        <ul class="skill-tags">
+                            <li>MySQL Database</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 6: Tools & Concepts -->
+                <div class="tron-card skill-card" id="skill-tools">
+                    <div class="card-edge"></div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <h4>UTILITIES & LOGIC</h4>
+                        <ul class="skill-tags">
+                            <li>Jira (Tracking)</li>
+                            <li>Git / GitHub</li>
+                            <li>SDLC Methodology</li>
+                            <li>STLC Methodology</li>
+                            <li>Agile / Scrum</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Projects / Operational Logs -->
+        <section id="projects" class="grid-section">
+            <h2 class="section-heading" data-text="03 // OPERATIONAL RUN LOGS">03 // OPERATIONAL RUN LOGS</h2>
+            
+            <div class="timeline-container">
+                <!-- Connector circuit line -->
+                <div class="timeline-circuit">
+                    <div class="circuit-energy-pulse"></div>
+                </div>
+
+                <!-- Timeline Item 1: SPARK Project -->
+                <div class="timeline-node" id="proj-spark">
+                    <div class="node-indicator"></div>
+                    <div class="tron-panel timeline-panel">
+                        <div class="panel-header">
+                            <span class="project-tag">ACADEMIC DIRECTIVE</span>
+                            <h3>PROJECT: SPARK (Smart Productivity & Reward Keeper)</h3>
+                        </div>
+                        <div class="panel-content">
+                            <p class="project-meta">DEVELOPED FRONTPASS & INTERCEPT ROUTINES // WEB APP</p>
+                            <ul class="bullet-list">
+                                <li>Architected a web-based productivity tracking engine incorporating HTML, CSS, JavaScript, and Java Servlets.</li>
+                                <li>Managed structural database integrity with MySQL records storage.</li>
+                                <li>Mapped, designed, and executed complete testing procedures: Functional, Regression, and Smoke sequences.</li>
+                                <li>Conducted validation runs using SQL commands and systematically logged errors inside the bug-tracking framework.</li>
+                            </ul>
+                            <div class="tech-badge-container">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JAVASCRIPT</span>
+                                <span>JAVA SERVLETS</span>
+                                <span>MYSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2: Training -->
+                <div class="timeline-node" id="training-qspiders">
+                    <div class="node-indicator"></div>
+                    <div class="tron-panel timeline-panel">
+                        <div class="panel-header">
+                            <span class="project-tag">8 MONTH TRAINEE ROUTINE</span>
+                            <h3>JAVA FULL STACK TRAINEE @ QSPIDERS</h3>
+                        </div>
+                        <div class="panel-content">
+                            <p class="project-meta">LOCATION: CHENNAI // SYSTEMS ARCHITECTURE & QA METHODOLOGIES</p>
+                            <ul class="bullet-list">
+                                <li>Rigorous training in Core Java syntax, Object-Oriented Programming (OOPs), JDBC connectors, and Java Servlets.</li>
+                                <li>Created modern layouts using HTML, CSS, and basic JavaScript.</li>
+                                <li>Gained key insights into manual QA cycles, automation sweeps, and software development methodologies.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3: Self Learning -->
+                <div class="timeline-node" id="self-learning">
+                    <div class="node-indicator"></div>
+                    <div class="tron-panel timeline-panel">
+                        <div class="panel-header">
+                            <span class="project-tag">AUTODIDACT ARCHIVE</span>
+                            <h3>MANUAL TESTING & SELENIUM AUTOMATION ROUTINES</h3>
+                        </div>
+                        <div class="panel-content">
+                            <p class="project-meta">SELF-DIRECTED SYSTEM ENHANCEMENTS</p>
+                            <ul class="bullet-list">
+                                <li>Drafted and deployed test specifications, test scenarios, and comprehensive validation plans.</li>
+                                <li>Performed exploratory, functional, smoke, and regression test sequences.</li>
+                                <li>Configured and compiled automated browser sweeps using Selenium WebDriver and TestNG under Java.</li>
+                                <li>Tracked, documented, and triaged critical defects using default bug lifecycle methodologies.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Education / Library Archives -->
+        <section id="education" class="grid-section">
+            <h2 class="section-heading" data-text="04 // SYSTEM LIBRARY NODES">04 // SYSTEM LIBRARY NODES</h2>
+            
+            <div class="education-grid">
+                <!-- MCA Card -->
+                <div class="tron-panel edu-panel" id="edu-mca">
+                    <div class="panel-header">
+                        <span class="year-stamp">2024 - 2026</span>
+                        <h3>MCA // MASTER OF COMPUTER APPLICATIONS</h3>
+                    </div>
+                    <div class="panel-content">
+                        <p class="institution">Asan Memorial College</p>
+                        <p class="university">Affiliated with University of Madras</p>
+                        <div class="edu-status">STATUS: DEPLOYED (IN PROGRESS)</div>
+                    </div>
+                </div>
+
+                <!-- BCA Card -->
+                <div class="tron-panel edu-panel" id="edu-bca">
+                    <div class="panel-header">
+                        <span class="year-stamp">2020 - 2023</span>
+                        <h3>BCA // BACHELOR OF COMPUTER APPLICATIONS</h3>
+                    </div>
+                    <div class="panel-content">
+                        <p class="institution">New Prince Shri Bhavani College</p>
+                        <p class="university">Affiliated with University of Madras</p>
+                        <div class="edu-status status-compiled">STATUS: COMPILED (COMPLETED)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Contact / Establish Uplink -->
+        <section id="contact" class="grid-section">
+            <h2 class="section-heading" data-text="05 // ESTABLISH TERMINAL UPLINK">05 // ESTABLISH TERMINAL UPLINK</h2>
+            
+            <div class="contact-terminal">
+                <div class="terminal-panel">
+                    <div class="panel-header">
+                        <span class="terminal-prompt"><i class="fa-solid fa-terminal"></i></span>
+                        <h3>UPLINK CHANNELS</h3>
+                    </div>
+                    <div class="panel-content">
+                        <p class="terminal-warning">// DIRECT COMM INTERCEPT PATHS</p>
+                        
+                        <div class="channels-grid">
+                            <!-- Location -->
+                            <div class="channel-card">
+                                <div class="channel-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="channel-info">
+                                    <span class="channel-label">GRID_COORDINATES</span>
+                                    <span class="channel-value">Chennai, Tamil Nadu, India</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Phone -->
+                            <a href="tel:+919176354522" class="channel-card active-channel">
+                                <div class="channel-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="channel-info">
+                                    <span class="channel-label">VOICE_BANDWIDTH</span>
+                                    <span class="channel-value">+91 9176354522</span>
+                                </div>
+                                <span class="channel-status">DIAL DIRECT</span>
+                            </a>
+                            
+                            <!-- Email -->
+                            <a href="mailto:hariharan072270@gmail.com" class="channel-card active-channel">
+                                <div class="channel-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="channel-info">
+                                    <span class="channel-label">DIGITAL_MAILBOX</span>
+                                    <span class="channel-value">hariharan072270@gmail.com</span>
+                                </div>
+                                <span class="channel-status">SEND TRANSMISSION</span>
+                            </a>
+                            
+                            <!-- LinkedIn -->
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="channel-card active-channel">
+                                <div class="channel-icon"><i class="fa-brands fa-linkedin"></i></div>
+                                <div class="channel-info">
+                                    <span class="channel-label">GRID_IDENTITY (LINKEDIN)</span>
+                                    <span class="channel-value">Hariharan S</span>
+                                </div>
+                                <span class="channel-status">INTERCEPT NODE</span>
+                            </a>
+
+                            <!-- GitHub -->
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="channel-card active-channel">
+                                <div class="channel-icon"><i class="fa-brands fa-github"></i></div>
+                                <div class="channel-info">
+                                    <span class="channel-label">CODE_REPOS (GITHUB)</span>
+                                    <span class="channel-value">github.com</span>
+                                </div>
+                                <span class="channel-status">ACCESS DIRECTORY</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-grid-line"></div>
+        <p>&copy; 2026 HARIHARAN.SYS. RECODED FOR THE DIGITAL GRID. ALL CHANNELS SECURED.</p>
+    </footer>
+
+    <!-- Scripts Injection -->
+    <script src="script.js"></script>
+</body>
+</html>
